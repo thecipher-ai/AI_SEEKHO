@@ -8,7 +8,7 @@
 > **Localhost Application Link:** [http://localhost:3000](http://localhost:3000)  
 > **Localhost Backend API Docs:** [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)  
 > **Live Vercel Deployment Link:** [https://cursus-timetable-builder.vercel.app](https://cursus-timetable-builder.vercel.app)  
-> **GitHub Repository:** [https://github.com/mohtashimshahid/AI_SEEKHO](https://github.com/mohtashimshahid/AI_SEEKHO)
+> **GitHub Repository:** [https://github.com/thecipher-ai/AI_SEEKHO](https://github.com/thecipher-ai/AI_SEEKHO)
 
 ---
 

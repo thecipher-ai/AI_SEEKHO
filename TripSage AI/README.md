@@ -19,7 +19,7 @@
 | **Frontend Web App** | Vercel | [https://tripsage.vercel.app](http://localhost:3000) *(Local: `http://localhost:3000`)* | 🟢 Active |
 | **FastAPI Backend REST API** | Railway / Render | [https://api.tripsage.railway.app](http://127.0.0.1:8000) *(Local: `http://127.0.0.1:8000`)* | 🟢 Active |
 | **Interactive OpenAPI Docs** | Swagger UI | [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs) | 🟢 Active |
-| **GitHub Repository** | GitHub | [https://github.com/mohtashimshahid/AI_SEEKHO](https://github.com/mohtashimshahid/AI_SEEKHO) | 🟢 Up-to-Date |
+| **GitHub Repository** | GitHub | [https://github.com/thecipher-ai/AI_SEEKHO](https://github.com/thecipher-ai/AI_SEEKHO) | 🟢 Up-to-Date |
 
 ---
 
